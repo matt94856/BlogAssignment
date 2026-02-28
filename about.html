@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Building Skills for the Digital World</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">Digital Skills</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="about.html" class="nav-link active">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="about-hero">
+      <div class="container">
+        <h1 class="about-hero__title">About Me</h1>
+      </div>
+    </section>
+
+    <section class="about-content">
+      <div class="container container--narrow">
+        <p>
+          I'm passionate about helping people thrive in the digital economy. My career has been shaped by the shift toward virtual work, and I've seen firsthand how the right skills and tools can unlock opportunities that didn't exist a decade ago.
+        </p>
+        <p>
+          I focus on digital literacy, remote collaboration, productivity systems, and career growth—because I believe these are the pillars of success in the modern workplace. Whether you're leading a distributed team, building your own business, or navigating a new role, the ability to work effectively online is no longer optional.
+        </p>
+        <p>
+          This site is where I share what I've learned. I write about the tools that make virtual work possible, the habits that improve focus and output, and the mindset shifts that help professionals stay relevant as the world continues to change. My goal is to offer practical, actionable advice—not theory for its own sake.
+        </p>
+        <p>
+          I'm confident in what works because I've tested it in real environments. I've worked across time zones, built processes for remote teams, and helped others transition from traditional office settings to flexible, location-independent work. The future of careers is being written now, and I'm committed to being part of that conversation.
+        </p>
+        <p>
+          If any of this resonates with you, I encourage you to explore the <a href="blog.html">blog</a> and reach out. I'm always interested in connecting with people who share a commitment to continuous learning and career growth.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__content">
+        <ul class="footer__nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+        <div class="footer__social">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="GitHub">gh</a>
+        </div>
+        <p class="footer__copyright">© 2025 Digital Skills. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('.nav-toggle')?.addEventListener('click', function() {
+      document.querySelector('.nav-list').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

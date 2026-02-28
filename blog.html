@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Building Skills for the Digital World</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">Digital Skills</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="blog.html" class="nav-link active">Blog</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero__headline">The Blog</h1>
+        <p class="hero__subheadline">
+          Practical insights on productivity, remote work, and building a future-ready career.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="blog-grid">
+          <article class="blog-card blog-card--featured">
+            <div class="blog-card__image">
+              <span class="blog-card__image-placeholder">☁️</span>
+            </div>
+            <div class="blog-card__content">
+              <p class="blog-card__meta">February 27, 2025</p>
+              <h2 class="blog-card__title">
+                <a href="post-virtual-work.html">How Working Virtually Is Reshaping the Future of Careers</a>
+              </h2>
+              <p class="blog-card__excerpt">
+                The way we work has fundamentally changed. Virtual work isn't just a trend—it's reshaping careers, industries, and the very definition of what it means to be productive.
+              </p>
+              <a href="post-virtual-work.html" class="btn btn--secondary" style="margin-top: var(--space-md); align-self: flex-start;">Read Article →</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card__image">
+              <span class="blog-card__image-placeholder">📋</span>
+            </div>
+            <div class="blog-card__content">
+              <p class="blog-card__meta">Coming Soon</p>
+              <h2 class="blog-card__title">
+                <a href="#">Essential Productivity Tools for Remote Teams</a>
+              </h2>
+              <p class="blog-card__excerpt">
+                A curated guide to the apps and platforms that help distributed teams stay aligned and deliver results.
+              </p>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card__image">
+              <span class="blog-card__image-placeholder">🚀</span>
+            </div>
+            <div class="blog-card__content">
+              <p class="blog-card__meta">Coming Soon</p>
+              <h2 class="blog-card__title">
+                <a href="#">Why Digital Literacy Is Your Competitive Advantage</a>
+              </h2>
+              <p class="blog-card__excerpt">
+                In a rapidly evolving economy, the ability to learn and adapt with digital tools sets top performers apart.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__content">
+        <ul class="footer__nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+        <div class="footer__social">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="GitHub">gh</a>
+        </div>
+        <p class="footer__copyright">© 2025 Digital Skills. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('.nav-toggle')?.addEventListener('click', function() {
+      document.querySelector('.nav-list').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

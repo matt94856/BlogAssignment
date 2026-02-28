@@ -1,0 +1,4 @@
+# Netlify config for static site (GitHub → Netlify)
+[build]
+  publish = "."
+  command = ""

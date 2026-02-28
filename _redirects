@@ -1,0 +1,4 @@
+# Clean URLs: serve .html files without extension in the URL
+/blog    /blog.html    200
+/about   /about.html   200
+/post/virtual-work    /post-virtual-work.html    200
